@@ -4,7 +4,7 @@
 
 ![](http://image.ibb.co/fL8nxn/Screen_Shot_2018_03_07_at_5_05_35_PM.png)
 
-![](http://image.ibb.co/n8TFiS/Screen_Shot_2018_03_07_at_5_05_53_PM.png)
+![](https://image.ibb.co/edSRtS/Screen_Shot_2018_03_07_at_5_05_53_PM.png)
 
 # Compose View Controller
 Insert Dreams Here draws inspiration from [Medium](https://medium.com/), an online publishing platform developed by Evan Williams, and launched in August 2012. The ComposeViewController should incorporate a rich text editor. 
